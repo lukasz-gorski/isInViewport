@@ -1,21 +1,39 @@
 {
   "name": "@roghz/isinviewport",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "isInViewport check",
+  "type": "module",
   "main": "index.js",
+  "module": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./index.js": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node test/api.test.mjs"
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com:lukasz-gorski/isInViewport.git"
+    "url": "git+https://github.com/lukasz-gorski/isInViewport.git"
   },
   "keywords": [
     "viewport",
     "isinviewport"
   ],
   "author": "Łukasz Górski",
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/lukasz-gorski/isInViewport/issues"
   },
